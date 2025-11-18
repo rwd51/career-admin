@@ -1,0 +1,12 @@
+services:
+  priyo-careers-admin-frontend:
+    image: priyo-careers-admin-frontend
+    build:
+      context: .
+    container_name: priyo-careers-admin-frontend
+    restart: always
+    ports:
+      - "3030:3000"
+    deploy:
+      restart_policy:
+        condition: on-failure
